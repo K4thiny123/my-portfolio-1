@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Dela Cruz | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1fb;--ink:#14183a;--card:#fff;--blue:#2f3cff;--sun:#ffd23f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1230;--ink:#eef1fb;--card:#1a1f4a;--blue:#8f98ff;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px}
+a{color:inherit;text-underline-offset:4px}
+nav div{display:flex;gap:18px}
+header{padding:80px 0 64px}
+h1{font-size:clamp(3rem,13vw,7.5rem);line-height:.95;font-weight:800;letter-spacing:-.03em}
+header p{max-width:34ch;font-size:1.25rem;margin:24px 0}
+.btn{display:inline-block;background:var(--sun);color:#14183a;padding:12px 22px;border-radius:40px;font-weight:800;text-decoration:none}
+h2{font-size:2rem;margin-bottom:20px}
+section{padding:40px 0}
+.project{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));background:var(--card);border-radius:18px;overflow:hidden;margin-bottom:20px}
+.shot{min-height:190px;background:var(--c);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.6rem}
+.info{padding:28px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.skills li{border:2px solid var(--blue);border-radius:40px;padding:6px 16px}
+footer{background:#2f3cff;color:#fff;padding:56px 0;margin-top:40px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+</style>
+</head>
+<body>
+<nav class="wrap"><strong>JDC</strong><div><a href="#gawa">Mga gawa</a><a href="#tungkol">Tungkol</a><a href="#contact">Contact</a></div></nav>
+<header class="wrap">
+  <h1>Juan<br>Dela Cruz</h1>
+  <p>Web developer na gumagawa ng mabilis at malinis na website para sa maliliit na negosyo.</p>
+  <a class="btn" href="#gawa">Tingnan ang mga gawa ko</a>
+</header>
+<main class="wrap">
+  <section id="gawa">
+    <h2>Mga gawa</h2>
+    <article class="project"><div class="shot" style="--c:#2f3cff">Online Menu</div><div class="info"><h3>Menu para sa karinderya</h3><p>Sample project: menu na madaling basahin sa phone. Palitan ng sarili mong gawa.</p></div></article>
+    <article class="project"><div class="shot" style="--c:#c2255c">Booking App</div><div class="info"><h3>Booking para sa salon</h3><p>Sample project: pagpili ng araw at oras ng appointment.</p></div></article>
+    <article class="project"><div class="shot" style="--c:#087f5b">Tracker</div><div class="info"><h3>Budget tracker</h3><p>Sample project: listahan ng gastos at buwanang kabuuan.</p></div></article>
+  </section>
+  <section id="tungkol">
+    <h2>Tungkol sa akin</h2>
+    <p>Ikuwento rito kung sino ka, saan ka nag-aral o nagtrabaho, at anong klaseng proyekto ang hanap mo.</p><br>
+    <ul class="skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Figma</li></ul>
+  </section>
+</main>
+<footer id="contact"><div class="wrap">
+  <h2>May proyekto ka? Usap tayo.</h2>
+  <p><a href="mailto:juan@example.com">juan@example.com</a></p>
+</div></footer>
+</body>
+</html>
